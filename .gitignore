@@ -13,9 +13,11 @@ venv/
 backend/data/
 backend/artifacts/
 
-# Node / Vite
+# Node / Vite / Netlify
 frontend/node_modules/
 frontend/dist/
+.netlify/
+**/.netlify/
 
 # OS metadata
 .DS_Store
