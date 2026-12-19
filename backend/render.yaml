@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: cinelens-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt && python scripts/build_artifacts.py --generate-sample-if-missing
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: OMDB_API_KEY
+        sync: false
+      - key: FANART_API_KEY
+        sync: false
+      - key: ENABLE_DB
+        value: "false"
+      - key: ENABLE_PG_TRGM
+        value: "false"
+      - key: ENABLE_PGVECTOR
+        value: "false"
+      - key: ENABLE_AUTH
+        value: "false"
+      - key: DATABASE_URL_POOLED
+        sync: false
+      - key: DATABASE_URL_DIRECT
+        sync: false
+      - key: AUTH_SECRET_KEY
+        sync: false

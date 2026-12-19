@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="cl-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#222a3f" />
+      <stop offset="100%" stop-color="#0d111a" />
+    </linearGradient>
+    <linearGradient id="cl-gold" x1="6" y1="6" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7cf75" />
+      <stop offset="55%" stop-color="#e5a93c" />
+      <stop offset="100%" stop-color="#c9891f" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="38" height="38" rx="10" fill="url(#cl-bg)" stroke="url(#cl-gold)" stroke-opacity="0.65" stroke-width="1.5" />
+  <!-- Outer cinema lens ring -->
+  <circle cx="20" cy="20" r="11.5" stroke="url(#cl-gold)" stroke-width="1.8" />
+  <!-- Subtle aperture blades -->
+  <path d="M20 8.5L23.5 14.5M30 14.3L23.8 17.5M30 25.7L23.8 22.5M20 31.5L16.5 25.5M10 25.7L16.2 22.5M10 14.3L16.2 17.5" stroke="#e5a93c" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round" />
+  <!-- Center play prism inside the lens -->
+  <circle cx="20" cy="20" r="6.2" fill="#0b0d13" stroke="url(#cl-gold)" stroke-opacity="0.5" stroke-width="1" />
+  <path d="M18.3 17.2L23.2 20L18.3 22.8V17.2Z" fill="url(#cl-gold)" />
+</svg>

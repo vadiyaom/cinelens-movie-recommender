@@ -1,0 +1,1 @@
+"""CineLens FastAPI backend package."""

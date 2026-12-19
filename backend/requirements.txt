@@ -1,0 +1,22 @@
+# Patched FastAPI + Starlette builds to guard against routing/auth bypass CVEs
+fastapi==0.165.2
+starlette==1.7.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+
+# Offline ML & Recommendation Engine
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+
+# Async TMDB Proxy & Local Environment Loading
+httpx==0.28.1
+python-dotenv==1.2.4
+
+# Security (v2 Auth Password Hashing)
+argon2-cffi==25.1.0
+
+# Optional v2 Neon PostgreSQL (PgBouncer transaction-pooler compatible v3 driver)
+psycopg[binary,pool]>=3.2.0
